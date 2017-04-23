@@ -1,1 +1,4 @@
 This is where my justification for design decisions go, as well as what the design actually was and its advantages.
+
+### Database
+Started off with the SQLite database that Django offers, since I didn't know at that time whether I wanted to save the documents and their outputs (to, for example, leverage caching technique to cut down on processing time down the line). In either case, it seemed a good idea to have a scalable database in the backend (I haven't worked too much with SQLite so can't be sure but the django documentation says [PostgreSQL is more scalable](https://docs.djangoproject.com/en/1.11/intro/tutorial02/).)
